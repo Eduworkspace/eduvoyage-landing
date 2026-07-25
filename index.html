@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eduvoyage — Study Abroad & Visa Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2545;--navy2:#13315C;--orange:#F26A21;--orange2:#C4501A;
+  --paper:#F7F5F0;--card:#fff;--ink:#101B2D;--muted:#5E6B80;--line:#DDE3EC;
+  --green:#1F7A5C;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+.wrap{max-width:640px;margin:0 auto;padding:0 22px}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;line-height:1.1}
+a{color:inherit}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:46px 0 40px}
+.kicker{color:var(--orange);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:34px;font-weight:800;margin-bottom:16px}
+.hero h1 .u{color:var(--orange)}
+.hero p{color:#C4D2E6;font-size:16px;margin-bottom:26px}
+.cta{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;padding:15px 30px;border-radius:6px;font-size:16px}
+.cta:hover{background:var(--orange2)}
+.cta.small{padding:12px 24px;font-size:15px}
+.trust{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
+.badge{border:1px solid #2C4A72;color:#9FB4D2;border-radius:999px;padding:6px 13px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase}
+
+/* offer band */
+.offer{background:var(--orange);color:#fff;padding:30px 0}
+.offer .lab{color:#FFE2D2;margin-bottom:10px}
+.offer h2{font-size:24px;font-weight:800;margin-bottom:10px}
+.offer p{color:#FFEEE4;font-size:15px;margin-bottom:20px}
+.offer .cta{background:#fff;color:var(--orange2)}
+.offer .cta:hover{background:#FFF2EA}
+
+/* sections */
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+.lab{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+h2.sec{font-size:23px;font-weight:800;margin-bottom:14px}
+.lead{font-size:16px;color:#33425A;margin-bottom:8px}
+
+.list{list-style:none;margin-top:14px}
+.list li{position:relative;padding:11px 0 11px 26px;border-bottom:1px solid var(--line);font-size:15.5px}
+.list li:last-child{border-bottom:none}
+.list li::before{content:"";position:absolute;left:0;top:18px;width:9px;height:9px;background:var(--orange);border-radius:2px}
+
+.why{display:grid;gap:14px;margin-top:16px}
+.why .item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:6px;padding:16px 18px}
+.why h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.why p{font-size:14.5px;color:#44536B}
+
+.credrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.cred{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:13px;font-weight:500}
+.cred b{color:var(--navy)}
+
+/* assessment */
+.assess{background:var(--navy2);color:#fff;border-radius:10px;padding:28px 24px;margin-top:8px}
+.assess h2{color:#fff;font-size:22px;font-weight:800;margin-bottom:12px}
+.assess ul{list-style:none;margin:14px 0}
+.assess li{padding:7px 0 7px 24px;position:relative;color:#D6E0EE;font-size:15px}
+.assess li::before{content:"→";position:absolute;left:0;color:var(--orange);font-weight:700}
+.assess .note{color:#9FB4D2;font-size:13.5px;margin:14px 0 20px}
+
+/* footer */
+footer{background:var(--navy);color:#9FB4D2;padding:34px 0;text-align:center}
+footer .name{color:#fff;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:16px;margin-bottom:8px}
+footer a{color:#C4D2E6;text-decoration:none}
+footer .tag{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6A80A2}
+
+@media(max-width:480px){.hero h1{font-size:28px}h2.sec,.offer h2{font-size:21px}}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Eduvoyage Ltd · Education Consulting</div>
+    <h1>HND or third class? You can still study in <span class="u">Canada</span>.</h1>
+    <p>Selected Canadian schools accept HND and third-class holders straight into a postgraduate diploma. January 2026 intake is open — and we handle your study permit application from start to finish.</p>
+    <a class="cta" href="#book">Book a consultation</a>
+    <div class="trust">
+      <span class="badge">British Council Trained</span>
+      <span class="badge">RC 7809748</span>
+      <span class="badge">RC 9586585</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHY / ABOUT -->
+<section>
+  <div class="wrap">
+    <div class="lab">Why Eduvoyage</div>
+    <h2 class="sec">We check before you apply</h2>
+    <p class="lead">Most refusals aren\'t about being unqualified. They happen because the wrong country was chosen, the documents didn\'t match, or nobody reviewed the file before submission.</p>
+    <div class="why">
+      <div class="item"><h3>We assess first</h3><p>We check your funds, academics and history before a naira is spent — so you apply where you\'ll actually be approved.</p></div>
+      <div class="item"><h3>British Council trained</h3><p>Formal training in UK study destination advising. Not guesswork.</p></div>
+      <div class="item"><h3>Registered and accountable</h3><p>Two CAC-registered companies. You know exactly who you\'re dealing with.</p></div>
+      <div class="item"><h3>We don\'t stop at the visa</h3><p>Flights, accommodation, arrival — we handle both the permit and the journey.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section>
+  <div class="wrap">
+    <div class="lab">What we handle</div>
+    <h2 class="sec">From application to arrival</h2>
+    <ul class="list">
+      <li>Admissions — school and course selection across Canada, the UK, Ireland, New Zealand and more</li>
+      <li>Visa application support — study permits and visitor visas, full documentation review</li>
+      <li>Scholarship guidance — finding the funding you actually qualify for</li>
+      <li>SOP and document review — the part most refusals come down to</li>
+      <li>Relocation support — flights, accommodation and arrival planning</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section>
+  <div class="wrap">
+    <div class="lab">Our partners</div>
+    <h2 class="sec">We work with trusted partners</h2>
+    <p class="lead">Recognised education partners that give your application stronger backing and a wider choice of schools.</p>
+    <div class="credrow">
+      <div class="cred"><b>Crizac</b></div>
+      <div class="cred"><b>Course Finder</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- CANADA OFFER -->
+<div class="offer">
+  <div class="wrap">
+    <div class="lab">January 2026 intake — open now</div>
+    <h2>Your qualification still qualifies you</h2>
+    <p>HND with lower or upper credit, or a third-class degree — there are Canadian colleges and universities that accept you into a postgraduate diploma. We match you to the right school and handle the study permit application.</p>
+    <a class="cta small" href="#book">Check if you qualify</a>
+  </div>
+</div>
+
+<!-- BOOK -->
+<section id="book">
+  <div class="wrap">
+    <div class="assess">
+      <div class="lab" style="color:#9FB4D2">Book</div>
+      <h2>Study Abroad Eligibility Assessment</h2>
+      <p style="color:#D6E0EE;font-size:15px">45 minutes with Aminat. We review your profile and tell you honestly which countries will approve you — and which won\'t. You leave with a written plan and a document checklist.</p>
+      <ul>
+        <li>Review of your funds, academics and work history</li>
+        <li>The best countries and schools for your case</li>
+        <li>A written plan and document checklist</li>
+        <li>Fee credited if you proceed with your full application</li>
+      </ul>
+      <p class="note">Not for everyone. If you\'d rather do it yourself, that\'s fine. If you want it handled properly — start here.</p>
+      <a class="cta" href="https://nestuge.com/s0ysjbvqm">Book now</a>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL & TOURS -->
+<section>
+  <div class="wrap">
+    <div class="lab">Travel & Tours</div>
+    <h2 class="sec">Planning a trip instead?</h2>
+    <p class="lead">We also handle flights, hotels, tours and visa processing for travellers — through Eduvoyage Travel and Tours Ltd. Dubai, Morocco, Qatar and more.</p>
+    <div style="margin-top:16px">
+      <a class="cta small" href="https://wa.me/2349043314277">Message us on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="name">Eduvoyage Ltd · Education Consulting &nbsp;·&nbsp; Eduvoyage Travel and Tours Ltd</div>
+    <div><a href="mailto:hello@eduvoyage.ltd">hello@eduvoyage.ltd</a> · +234 904 331 4277</div>
+    <div class="tag">Expert Guidance, Exceptional Journeys</div>
+  </div>
+</footer>
+
+</body>
+</html>
